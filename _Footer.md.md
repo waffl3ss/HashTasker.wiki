@@ -1,0 +1,1 @@
+**HashTasker v1.3.2** | [Repository](https://github.com/waffl3ss/HashTasker) | [Releases](https://github.com/waffl3ss/HashTasker/releases) | [Changelog](https://github.com/waffl3ss/HashTasker/blob/main/Server/changelog.md) | [Report an Issue](https://github.com/waffl3ss/HashTasker/issues) | MIT License
